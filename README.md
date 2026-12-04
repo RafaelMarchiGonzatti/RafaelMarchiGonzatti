@@ -1,6 +1,6 @@
 # Hi 👋, I'm Rafael Gonzatti
 
-🚀 **Data Science & AI Student | Java & Python Learner  
+🚀 Data Science & AI Student | Java & Python Learner  
 🇧🇷 Brazil
 
 ---
